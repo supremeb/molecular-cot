@@ -1,0 +1,11 @@
+# Core
+anthropic>=0.40.0
+numpy>=1.24.0
+
+# Optional — install only what you need
+openai>=1.0.0           # for OpenAI backend
+google-generativeai>=0.8.0  # for Gemini backend
+requests>=2.31.0        # for Ollama backend
+
+# Testing
+pytest>=8.0.0
